@@ -20,12 +20,12 @@
 
 | Field | Details |
 |---|---|
-| **Name** | Anmol Panchal |
+| **Name** | Shubham Singh |
 | **Branch** | B.Tech — Computer Science Engineering |
 | **Year** | 2nd Year |
 | **Course** | Data Science |
-| **Email** | panchalji9705@gmail.com |
-| **Phone** | +91 77422 03252 |
+| **Email** | narukasingh79@gmail.com |
+| **Phone** | +91 9784965562 |
 
 ---
 
@@ -61,4 +61,3 @@ The model is trained on the UCI Thyroid Disease Dataset, focusing on the followi
 | **Lab Results** | **TSH**, **T3**, **TT4**, **T4U**, **FTI** |
 
 ---
-Made with ❤️ by <strong>Anmol Panchal</strong> · B.Tech CSE, 2nd Year · Data Science</div>
